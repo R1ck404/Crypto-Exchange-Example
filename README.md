@@ -116,3 +116,9 @@ class ExchangeName extends Exchange {
 
 Im not sure if i will continue to work on this project, but if people want me to i will probaly continue.
 For private support, Contact me via discord Rick404#8294.
+
+
+## Contribution
+
+This project was improved as part of a learning contribution.
+Contributor: Sneha Debnath
